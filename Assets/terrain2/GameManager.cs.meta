@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: c2a52fae1f421c54bb4cf538add8ec53
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - candleTrackerUI: {instanceID: 0}
+  - ritualText: {instanceID: 0}
+  - completionText: {instanceID: 0}
+  - ritualCircleRoot: {instanceID: 0}
+  - ritualGlowLight: {instanceID: 0}
+  - atmLeavesB: {fileID: 172424, guid: ab1d7b194de648340a71ccc21062a218, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

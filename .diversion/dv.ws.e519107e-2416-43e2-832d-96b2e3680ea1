@@ -1,0 +1,16 @@
+{
+  "WorkspaceID": "dv.ws.e519107e-2416-43e2-832d-96b2e3680ea1",
+  "RepoID": "dv.repo.8a96af84-fe52-49f2-92b7-ee18ed530cd9",
+  "Path": "C:\\Users\\Mumar\\The Last Ritual",
+  "AccountID": "Google_106578684914952571246",
+  "BranchID": "dv.branch.19",
+  "BranchName": "master1",
+  "CommitID": "dv.commit.53",
+  "Paused": false,
+  "ShouldDownload": false,
+  "RepoName": "The_Last_Ritual_2ndRepo",
+  "PauseReason": "Temporary error - retrying automatically",
+  "ReadOnly": false,
+  "DigestMethod": "sha1",
+  "OrganizationTier": "UNKNOWN"
+}
